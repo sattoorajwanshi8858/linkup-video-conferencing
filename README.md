@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LinkUp - Video Conferencing App
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.0+-blue.svg)
@@ -35,3 +36,7 @@ A lightweight, customizable, and affordable video conferencing solution built wi
    ```bash
    git clone https://github.com/your-username/linkup-video-conferencing.git
    cd linkup-video-conferencing
+=======
+# linkup-video-conferencing
+A lightweight video conferencing app built with Flutte
+>>>>>>> 4af2a29fe9ab47800d5a33540fc9e50dbf91391e
